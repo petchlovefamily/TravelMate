@@ -1,0 +1,73 @@
+Array
+(
+)
+
+Array
+(
+)
+Array
+(
+)
+
+Array
+(
+)
+
+Array
+(
+    [user_id] => 4
+    [name] => reeeee
+    [bio] => aeee
+)
+
+Array
+(
+    [user_id] => 1
+    [name] => addddd
+    [bio] => hallo
+)
+
+Array
+(
+    [user_id] => 5
+    [name] => op
+    [bio] => op
+)
+
+Array
+(
+    [user_id] => 2
+    [name] => messi
+    [email] => lionel@gmail.com
+    [bio] => goat
+    [password] => 1
+)
+
+Array
+(
+    [user_id] => 2
+    [name] => messi
+    [email] => messil@gmail.com
+    [bio] => goat
+    [password] => 123
+)
+
+Array
+(
+    [user_id] => 2
+    [name] => messi
+    [email] => messil@gmail.com
+    [bio] => goat
+    [password] => 123
+)
+
+Array
+(
+    [user_id] => 2
+    [name] => messi
+    [email] => messil@gmail.com
+    [bio] => goat
+    [password] => 123
+)
+
+Query: UPDATE users SET name = 'messi', email = 'messil@gmail.com', bio = 'goat', password = '$2y$10$Z80J.bMuaMmhkLGBRWWLleTfhYLE0cTa4JprF62.cCZmNgVajI0E2' WHERE id = ?
